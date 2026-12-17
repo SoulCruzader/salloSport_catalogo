@@ -1,0 +1,27 @@
+:root { --emerald: #047857; --emerald-dark: #064e3b; }
+body { background: #fff; }
+.hero {
+  background: repeating-linear-gradient(115deg, var(--emerald) 0 60px, var(--emerald-dark) 60px 64px);
+  color: #fff;
+  padding: 3rem 0;
+}
+.hero h1 { font-size: clamp(2.5rem, 9vw, 5rem); font-weight: 800; font-style: italic; }
+.btn-success {
+  --bs-btn-bg: var(--emerald); --bs-btn-border-color: var(--emerald);
+  --bs-btn-hover-bg: var(--emerald-dark); --bs-btn-hover-border-color: var(--emerald-dark);
+}
+.btn-outline-success {
+  --bs-btn-color: var(--emerald); --bs-btn-border-color: var(--emerald);
+  --bs-btn-hover-bg: var(--emerald);
+}
+.product h2 { font-size: 1rem; }
+.price { color: var(--emerald); font-weight: 700; }
+.no-image {
+  aspect-ratio: 1; display: grid; place-items: center;
+  font-size: 2rem; color: var(--emerald); background: #ecfdf5;
+}
+.product img { aspect-ratio: 1; object-fit: cover; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 { animation: enter .6s ease-out both; }
+  @keyframes enter { from { opacity: 0; transform: translateX(-30px); } }
+}
